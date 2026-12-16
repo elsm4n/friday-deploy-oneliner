@@ -5,8 +5,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ONE_LINER = (
-    "Deploying to prod on Friday is swearing it's zero-risk "
-    "while quietly packing your laptop charger for a wedding."
+    "I deployed to prod on Friday, closed my laptop, and spent dinner "
+    "secretly refreshing our status page like my ex's Instagram."
 )
 
 
